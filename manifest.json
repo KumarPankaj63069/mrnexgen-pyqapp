@@ -1,0 +1,9 @@
+{
+  "name": "MR NexGen PYQ Master",
+  "short_name": "PYQ Master",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1226",
+  "theme_color": "#101a35",
+  "description": "PDF based PYQ practice with timer, negative marking, history and wrong answer practice."
+}

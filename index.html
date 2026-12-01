@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101a35">
+<title>MR NexGen — PYQ Master</title>
+<link rel="manifest" href="manifest.json">
+<style>
+:root{--bg:#0b1226;--panel:#121e3b;--panel2:#18284b;--line:#2a3b62;--text:#f4f7ff;--muted:#aab8d6;--orange:#ff8a35;--blue:#4b8dff;--green:#35c98a;--red:#ff6578}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 90% 0,#1c3767 0,transparent 32%),var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
+.wrap{max-width:900px;margin:auto;padding:22px 16px 50px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:26px}.brand{display:flex;align-items:center;gap:11px}.logo{width:45px;height:45px;border-radius:14px;background:linear-gradient(135deg,var(--orange),#ffb15b);display:grid;place-items:center;color:#15213d;font-weight:950;font-size:20px;box-shadow:0 8px 25px #ff8a3533}.brand h1{font-size:19px;margin:0}.brand small{color:var(--muted)}.pill{border:1px solid #34517e;border-radius:99px;padding:7px 11px;color:#b9d2ff;font-size:12px}
+.hero{padding:26px 22px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(135deg,#192d55,#111d39);margin-bottom:18px}.eyebrow{color:#ffb36d;font-size:12px;font-weight:800;letter-spacing:1.4px}.hero h2{font-size:clamp(26px,5vw,39px);line-height:1.12;margin:10px 0}.hero p{color:var(--muted);line-height:1.6;margin:0;max-width:650px}
+.card{background:#111d38;border:1px solid var(--line);border-radius:20px;padding:20px;margin:16px 0;box-shadow:0 14px 35px #0002}.card h3{margin:0 0 8px;font-size:18px}.muted{color:var(--muted);font-size:13px;line-height:1.55}
+.upload{border:1.5px dashed #5574a9;border-radius:16px;padding:25px 14px;text-align:center;background:#172746;margin-top:15px}.upload .upicon{font-size:32px}.upload strong{display:block;margin:7px 0}.btn{border:0;border-radius:13px;padding:13px 18px;font-weight:800;font-size:14px;cursor:pointer;background:linear-gradient(135deg,var(--orange),#ffad58);color:#17213b}.btn.secondary{background:#24385f;color:#eaf1ff;border:1px solid #405a89}.btn:disabled{opacity:.45;cursor:not-allowed}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:15px}.status{margin-top:12px;color:#b8c9e8;font-size:13px;white-space:pre-wrap}.hidden{display:none!important}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}.stat{background:#19294b;border:1px solid #30466f;border-radius:14px;padding:13px}.stat b{font-size:21px;display:block}.stat span{font-size:11px;color:var(--muted)}
+.progress{height:7px;background:#29395c;border-radius:10px;overflow:hidden;margin:14px 0}.progress div{height:100%;background:linear-gradient(90deg,var(--blue),var(--orange));width:0}
+.qhead{display:flex;justify-content:space-between;align-items:center;gap:10px;color:#a9c6ff;font-size:13px;font-weight:700}.qtext{font-size:20px;line-height:1.5;margin:20px 0}.option{width:100%;text-align:left;background:#182849;border:1px solid #344a73;color:#edf3ff;padding:14px;border-radius:13px;margin:7px 0;cursor:pointer;display:flex;gap:12px;align-items:flex-start;font-size:15px;line-height:1.4}.option .letter{flex:none;width:26px;height:26px;border-radius:8px;background:#2a416b;display:grid;place-items:center;font-weight:800}.option.selected{border-color:var(--blue);background:#203d70}.option.correct{border-color:var(--green);background:#123b39}.option.wrong{border-color:var(--red);background:#482638}
+.navgrid{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}.navnum{width:37px;height:36px;border-radius:10px;border:1px solid #3b5078;background:#1a2a4a;color:#e7eeff}.navnum.done{background:#245d59;border-color:#35a98a}.navnum.current{outline:2px solid var(--orange)}
+.resultgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.resultbox{padding:15px;border-radius:14px;background:#19294b;border:1px solid #33496f}.resultbox b{display:block;font-size:25px}.resultbox span{font-size:12px;color:var(--muted)}
+.reviewitem{border:1px solid #34496f;background:#172746;padding:15px;border-radius:14px;margin:10px 0}.reviewitem p{line-height:1.5}.tag{font-size:11px;font-weight:800;padding:5px 8px;border-radius:20px}.good{background:#174c40;color:#76edc1}.bad{background:#512b3a;color:#ff9cab}.warning{color:#ffc27e}
+footer{text-align:center;color:#7184a9;font-size:11px;margin-top:25px}
+@media(max-width:520px){.wrap{padding:15px 12px 35px}.hero{padding:22px 17px}.card{padding:16px}.qtext{font-size:18px}.stats{gap:7px}.stat{padding:10px}.stat b{font-size:18px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><div class="brand"><div class="logo">P</div><div><h1>MR NexGen</h1><small>PYQ MASTER • PDF • Practice • Perform</small></div></div><span class="pill">SMART TEST</span></header>
+<section class="hero"><div class="eyebrow">MR NEXGEN • YOUR PERSONAL EXAM ARENA</div><h2>Turn your PDF into a<br><span style="color:#ff9b4d">Smart Exam.</span></h2><p>Upload your question PDF, practice MCQs and check your performance instantly. Your PDF stays in this browser session.</p></section>
+<section id="home" class="card">
+<h3>📄 Upload your question PDF</h3><p class="muted">PDF should contain question numbers, four options (A–D) and answers such as “Answer: B”, “Ans. B” or a separate answer key.</p>
+<div class="upload"><div class="upicon">☁️</div><strong>Choose your PDF file</strong><span class="muted">Select a text-based PDF from your device</span><div class="actions" style="justify-content:center"><label class="btn" for="pdfFile">Choose PDF</label><input id="pdfFile" type="file" accept="application/pdf,.pdf" hidden></div><div id="fileName" class="status">No file selected</div></div>
+<div class="actions"><button id="parseBtn" class="btn" disabled>Generate PYQ Test →</button></div><div id="status" class="status"></div>
+<div class="muted warning" style="margin-top:12px">Note: Scanned/photo PDFs need OCR and may not be readable. Always verify extracted answers before starting your test.</div>
+</section>
+<section id="setup" class="card hidden"><h3>Test ready 🎯</h3><p id="summary" class="muted"></p><div class="stats"><div class="stat"><b id="totalQ">0</b><span>QUESTIONS</span></div><div class="stat"><b>4</b><span>OPTIONS EACH</span></div><div class="stat"><b>∞</b><span>YOUR PRACTICE</span></div></div><div class="card" style="margin:14px 0 0;padding:15px;background:#142342">
+<h3>⚙️ Test Settings</h3>
+<div class="muted" style="margin:8px 0">Subject / Test name</div>
+<input id="subjectName" maxlength="50" placeholder="e.g. Python / C Programming" style="width:100%;padding:12px;border-radius:10px;border:1px solid #405a89;background:#0e1a34;color:white">
+<div class="muted" style="margin:12px 0 7px">Test duration</div>
+<select id="duration" style="width:100%;padding:12px;border-radius:10px;background:#0e1a34;color:white;border:1px solid #405a89">
+<option value="0">No timer</option><option value="15">15 minutes</option><option value="30" selected>30 minutes</option><option value="45">45 minutes</option><option value="60">60 minutes</option>
+</select>
+<div class="muted" style="margin:12px 0 7px">Negative marking per wrong answer</div>
+<select id="negative" style="width:100%;padding:12px;border-radius:10px;background:#0e1a34;color:white;border:1px solid #405a89">
+<option value="0">No negative marking</option><option value="0.25" selected>-0.25</option><option value="0.33">-0.33</option><option value="0.5">-0.50</option><option value="1">-1.00</option>
+</select>
+<label style="display:flex;gap:10px;align-items:center;margin-top:14px;color:#dce7ff"><input id="randomize" type="checkbox" checked style="width:18px;height:18px"> Randomize question order</label>
+</div>
+<div class="actions"><button id="startBtn" class="btn">Start Test</button><button id="backBtn" class="btn secondary">Upload another PDF</button></div></section>
+<section id="test" class="card hidden"><div class="qhead"><span id="qCount">QUESTION 1</span><span id="answeredCount">0 answered</span><span id="timerDisplay" class="pill">30:00</span></div><div class="progress"><div id="progressBar"></div></div><div id="questionText" class="qtext"></div><div id="options"></div><div class="actions" style="justify-content:space-between"><button id="prevBtn" class="btn secondary">← Previous</button><button id="nextBtn" class="btn">Next →</button></div><div style="margin-top:22px"><div class="qhead"><span>QUESTION PALETTE</span><span class="muted">Green = answered</span></div><div id="navgrid" class="navgrid"></div></div><div class="actions"><button id="submitBtn" class="btn" style="width:100%">Submit Test ✓</button></div></section>
+<section id="result" class="card hidden"><div class="eyebrow">TEST COMPLETED</div><h2 style="margin:8px 0 3px">Your Result 🏆</h2><p class="muted" id="resultSub"></p><div class="stats"><div class="stat"><b id="score">0/0</b><span>SCORE</span></div><div class="stat"><b id="percent">0%</b><span>PERCENTAGE</span></div><div class="stat"><b id="accuracy">0%</b><span>ACCURACY</span></div></div><div class="resultgrid"><div class="resultbox"><b id="right" style="color:var(--green)">0</b><span>Correct</span></div><div class="resultbox"><b id="wrong" style="color:var(--red)">0</b><span>Incorrect</span></div><div class="resultbox"><b id="skip">0</b><span>Unanswered</span></div><div class="resultbox"><b id="attempted">0</b><span>Attempted</span></div></div><div class="actions"><button id="reviewBtn" class="btn">Review Answers</button><button id="retryBtn" class="btn secondary">Retake Test</button><button id="newBtn" class="btn secondary">New PDF</button></div></section>
+<section id="review" class="card hidden"><h3>Answer Review</h3><p class="muted">Compare your selected answer with the correct answer.</p><div id="reviewList"></div><button id="closeReview" class="btn secondary">Back to Result</button></section>
+<section id="historyCard" class="card"><h3>📊 Test History</h3><p class="muted">Your recent results are saved on this device.</p><div id="historyList" class="muted">No tests completed yet.</div><div class="actions"><button id="clearHistory" class="btn secondary">Clear History</button><button id="wrongPractice" class="btn secondary">Practice Wrong Questions</button></div><div id="wrongInfo" class="status"></div></section>
+<footer>MR NexGen • PYQ MASTER • Your personal exam practice system</footer>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script>
+pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+const $=id=>document.getElementById(id);
+let questions=[],answers=[],current=0,filename='',testQuestions=[],testSubject='General',negativeMark=0.25,timerSeconds=0,timerHandle=null,wrongPool=[];
+const STORE='mrnexgen_pyq_history_v1';
+function getHistory(){try{return JSON.parse(localStorage.getItem(STORE)||'[]')}catch(e){return []}}
+function saveHistory(item){const h=getHistory();h.unshift(item);localStorage.setItem(STORE,JSON.stringify(h.slice(0,50)));renderHistory()}
+function renderHistory(){const h=getHistory(),el=document.getElementById('historyList');if(!el)return;if(!h.length){el.textContent='No tests completed yet.';return;}el.innerHTML='';h.forEach(x=>{const d=document.createElement('div');d.className='reviewitem';d.style.margin='8px 0';const b=document.createElement('b');b.textContent=x.subject+' • '+x.date;const p=document.createElement('div');p.className='muted';p.textContent=`Score ${x.score}/${x.total} • ${x.percent}% • Correct ${x.right} • Wrong ${x.wrong}`;d.append(b,p);el.append(d);});}
+function stopTimer(){if(timerHandle){clearInterval(timerHandle);timerHandle=null;}}
+function startTimer(minutes){stopTimer();timerSeconds=minutes*60;updateTimer();if(!minutes){$('timerDisplay').textContent='No timer';return;}timerHandle=setInterval(()=>{timerSeconds--;updateTimer();if(timerSeconds<=0){stopTimer();alert('Time is over. Your test will be submitted automatically.');showResult(true);}},1000);}
+function updateTimer(){const m=Math.floor(Math.max(0,timerSeconds)/60),s=Math.max(0,timerSeconds)%60;$('timerDisplay').textContent=String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');if(timerSeconds<=60)$('timerDisplay').style.color='#ff8794';else $('timerDisplay').style.color='#b9d2ff';}
+function shuffleCopy(a){const b=a.slice();for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]];}return b;}
+const sections=['home','setup','test','result','review'];
+function show(id){sections.forEach(s=>$(s).classList.toggle('hidden',s!==id));}
+$('pdfFile').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;filename=f.name;$('fileName').textContent='Selected: '+filename;$('parseBtn').disabled=false;$('status').textContent='';});
+function groupLines(items){let lines=[];for(const it of items){const y=Math.round(it.transform[5]);let line=lines.find(x=>Math.abs(x.y-y)<=3);if(!line){line={y,text:''};lines.push(line)}line.text+=(line.text?' ':'')+it.str;}return lines.sort((a,b)=>b.y-a.y).map(x=>x.text.trim()).filter(Boolean);}
+function parseAnswer(s){let m=s.match(/(?:correct\s*answer|answer\s*key|ans(?:wer)?|correct)\s*[:.)\-]?\s*[\(\[]?([A-D])[\)\]]?/i);if(m)return m[1].toUpperCase();return null;}
+function parseQuestions(text){
+ let lines=text.replace(/\u00a0/g,' ').split(/\n+/).map(x=>x.trim()).filter(Boolean);
+ let qs=[],cur=null,answerKey={};
+ // Detect separate answer-key entries such as 1-A, 1. A, Q1: B
+ for(const line of lines){let m=line.match(/^(?:Q(?:uestion)?\s*)?(\d{1,3})\s*[\.\):-]\s*([A-D])\s*$/i)||line.match(/^(?:Q(?:uestion)?\s*)?(\d{1,3})\s*[-:]\s*([A-D])\s*$/i);if(m)answerKey[+m[1]]=m[2].toUpperCase();}
+ const startRe=/^(?:Q(?:uestion)?\s*)?(\d{1,3})\s*[\.)]\s+(.+)/i;
+ for(let line of lines){
+   // Skip standalone numbered answer-key entries such as "1. B" or "Q1: B".
+   if(/^(?:Q(?:uestion)?\\s*)?\\d{1,3}\\s*[.:)-]\\s*[A-D]$/i.test(line) || /^(?:Q(?:uestion)?\\s*)?\\d{1,3}\\s*[-:]\\s*[A-D]$/i.test(line)) continue;
+   let sm=line.match(startRe);
+   if(sm){if(cur)qs.push(cur);cur={num:+sm[1],parts:[sm[2]],opts:{},ans:null};continue;}
+   if(!cur)continue;
+   let am=parseAnswer(line);if(am){cur.ans=am;continue;}
+   // Option label can be A), A., (A), A: and text
+   let om=line.match(/^\s*(?:\(([A-D])\)|([A-D])[\).:]|([A-D])\s+-)\s*(.+)$/i);
+   if(om){let key=(om[1]||om[2]||om[3]).toUpperCase();cur.opts[key]=om[4].trim();continue;}
+   // Inline answer marker
+   let inline=line.match(/(?:Ans(?:wer)?|Correct\s*Answer)\s*[:\-]\s*([A-D])/i);if(inline){cur.ans=inline[1].toUpperCase();line=line.replace(inline[0],'').trim();if(!line)continue;}
+   // Lines after all four options may belong to next content; append as question continuation otherwise
+   if(Object.keys(cur.opts).length<4)cur.parts.push(line);
+ }
+ if(cur)qs.push(cur);
+ return qs.map(q=>({num:q.num,text:q.parts.join(' ').replace(/\s+/g,' ').trim(),options:['A','B','C','D'].map(k=>q.opts[k]||''),correct:q.ans||answerKey[q.num]||null})).filter(q=>q.text&&q.options.every(Boolean));
+}
+$('parseBtn').onclick=async()=>{
+ const f=$('pdfFile').files[0];if(!f)return;
+ $('parseBtn').disabled=true;$('status').textContent='Reading PDF… please wait';
+ try{
+  const data=await f.arrayBuffer(),pdf=await pdfjsLib.getDocument({data}).promise;let all='';
+  for(let i=1;i<=pdf.numPages;i++){const page=await pdf.getPage(i);const content=await page.getTextContent();all+=groupLines(content.items).join('\n')+'\n';$('status').textContent=`Reading page ${i} of ${pdf.numPages}…`;}
+  questions=parseQuestions(all);
+  const withAnswers=questions.filter(q=>q.correct);
+  if(!questions.length)throw new Error('No complete MCQs detected. Please check that this is a text-based PDF with numbered questions and A/B/C/D options.');
+  if(withAnswers.length!==questions.length){
+    $('status').textContent=`Found ${questions.length} questions; ${withAnswers.length} have detected answers. Some answer formats may not be recognized. You can still start, but unanswered keys will not count as correct.`;
+  }else $('status').textContent=`Successfully extracted ${questions.length} questions and answer keys.`;
+  $('summary').textContent=`${filename} • ${questions.length} complete MCQs found • ${withAnswers.length} answer keys detected`;
+  $('totalQ').textContent=questions.length;show('setup');
+ }catch(err){$('status').textContent='Could not read this PDF: '+err.message+'\nTry a selectable-text PDF. Scanned PDFs require OCR.';}
+ $('parseBtn').disabled=false;
+};
+$('backBtn').onclick=()=>show('home');
+$('startBtn').onclick=()=>{testSubject=$('subjectName').value.trim()||filename.replace(/\.pdf$/i,'')||'General';negativeMark=Number($('negative').value)||0;testQuestions=$('randomize').checked?shuffleCopy(questions):questions.slice();answers=Array(testQuestions.length).fill(null);current=0;show('test');renderQuestion();startTimer(Number($('duration').value)||0);};
+function renderQuestion(){
+ const q=testQuestions[current];$('qCount').textContent=`QUESTION ${current+1} / ${testQuestions.length}`;$('answeredCount').textContent=answers.filter(x=>x!==null).length+' answered';
+ $('progressBar').style.width=((current+1)/testQuestions.length*100)+'%';$('questionText').textContent=q.text;
+ $('options').innerHTML='';['A','B','C','D'].forEach((k,i)=>{const b=document.createElement('button');b.className='option'+(answers[current]===k?' selected':'');const l=document.createElement('span');l.className='letter';l.textContent=k;const t=document.createElement('span');t.textContent=q.options[i];b.append(l,t);b.onclick=()=>{answers[current]=k;renderQuestion();};$('options').append(b);});
+ $('prevBtn').disabled=current===0;$('nextBtn').textContent=current===testQuestions.length-1?'Last Question':'Next →';
+ $('navgrid').innerHTML='';testQuestions.forEach((q,i)=>{const b=document.createElement('button');b.className='navnum'+(answers[i]?' done':'')+(i===current?' current':'');b.textContent=i+1;b.onclick=()=>{current=i;renderQuestion();};$('navgrid').append(b);});
+}
+$('prevBtn').onclick=()=>{if(current>0){current--;renderQuestion();}};
+$('nextBtn').onclick=()=>{if(current<testQuestions.length-1){current++;renderQuestion();}};
+$('submitBtn').onclick=()=>{const skipped=answers.filter(x=>x===null).length;if(!confirm(`Submit test?\nAnswered: ${answers.length-skipped}\nUnanswered: ${skipped}`))return;showResult();};
+function showResult(autoSubmit=false){
+ stopTimer();
+ let right=0,wrong=0,skip=0,scorable=0;testQuestions.forEach((q,i)=>{if(!q.correct){if(answers[i]===null)skip++;else wrong++;return;}scorable++;if(answers[i]===null)skip++;else if(answers[i]===q.correct)right++;else wrong++;});
+ const attempted=answers.filter(x=>x!==null).length,raw=right-(wrong*negativeMark),score=Math.max(0,raw),percent=scorable?Math.max(0,Math.round(score/scorable*100)):0,accuracy=attempted?Math.round(right/attempted*100):0;
+ $('score').textContent=score.toFixed(2)+'/'+scorable;$('percent').textContent=percent+'%';$('accuracy').textContent=accuracy+'%';$('right').textContent=right;$('wrong').textContent=wrong;$('skip').textContent=answers.filter(x=>x===null).length;$('attempted').textContent=attempted;
+ $('resultSub').textContent=`${testSubject} • ${filename} • ${testQuestions.length} questions${autoSubmit?' • Time ended':''}`;
+ const wrongItems=testQuestions.filter((q,i)=>q.correct&&answers[i]!==q.correct);wrongPool=wrongItems;
+ saveHistory({subject:testSubject,date:new Date().toLocaleString(),score:score.toFixed(2),total:scorable,percent,right,wrong,skipped:answers.filter(x=>x===null).length,items:wrongItems});
+ show('result');
+}
+$('reviewBtn').onclick=()=>{const list=$('reviewList');list.innerHTML='';testQuestions.forEach((q,i)=>{const d=document.createElement('div');d.className='reviewitem';const status=!answers[i]?'Not attempted':!q.correct?'Answer key not detected':answers[i]===q.correct?'Correct':'Incorrect';const tag=document.createElement('span');tag.className='tag '+(status==='Correct'?'good':status==='Incorrect'?'bad':'');tag.textContent=status;const p=document.createElement('p');p.textContent=`Q${i+1}. ${q.text}`;d.append(tag,p);['A','B','C','D'].forEach((k,j)=>{const line=document.createElement('div');line.className='muted';line.style.margin='5px 0';line.textContent=`${k}. ${q.options[j]}${q.correct===k?'  ✓ Correct answer':''}${answers[i]===k?'  • Your answer':''}`;d.append(line);});if(!q.correct){const note=document.createElement('div');note.className='muted warning';note.textContent='Correct answer was not detected from the PDF.';d.append(note);}list.append(d);});show('review');};
+$('closeReview').onclick=()=>show('result');$('retryBtn').onclick=()=>{answers=Array(testQuestions.length).fill(null);current=0;show('test');renderQuestion();startTimer(Number($('duration').value)||0);};$('newBtn').onclick=()=>{stopTimer();questions=[];testQuestions=[];answers=[];$('pdfFile').value='';$('fileName').textContent='No file selected';$('parseBtn').disabled=true;$('status').textContent='';show('home');};
+$('clearHistory').onclick=()=>{if(confirm('Clear all saved test history from this device?')){localStorage.removeItem(STORE);renderHistory();}};
+$('wrongPractice').onclick=()=>{if(!wrongPool.length){$('wrongInfo').textContent='No wrong-question set available yet. Complete a test first.';return;}testQuestions=shuffleCopy(wrongPool);answers=Array(testQuestions.length).fill(null);current=0;testSubject='Wrong Practice • '+testSubject;show('test');renderQuestion();startTimer(0);$('wrongInfo').textContent='';};
+renderHistory();
+if('serviceWorker' in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
+</script>
+</body></html>
